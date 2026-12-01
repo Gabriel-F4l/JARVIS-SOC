@@ -1,0 +1,16 @@
+# Segredos e dados brutos
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.log
+alerts.json
+ossec.conf
+wazuh_manager.conf
+*.bak
+*backup*
+secrets/
+raw-evidence/
